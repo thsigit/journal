@@ -12,6 +12,12 @@ tags:
   - xfce
   - power
   - baloo
+nav:
+  series: "Switch workstation desktop from XFCE to KDE Plasma 6"
+  part: 1
+  next:
+    title: "KDE Plasma 6 Catppuccin Theme, Deskflow Clipboard, and SDDM QML Dependencies"
+    slug: 2026-12-14-kde-plasma-6-catppuccin-theme-deskflow-sddm
 ---
 
 # Switch workstation desktop from XFCE to KDE Plasma 6 (Wayland default)
@@ -96,3 +102,5 @@ deskflow connected to 192.168.1.105:24800
 - **Dotfiles archive:** `~/Documents/xfce4-dotfiles-2026-12-14.tar.gz` (xfce4 + Thunar). Original dotfiles repo left dirty with unrelated live-state changes; not committed.
 - **Power policy ownership:** with PPD active on `#workstation`, manage profiles via `powerprofilesctl` (Balanced/Power Saver/Performance) rather than the removed manual governor/EPP.
 - **Documentation:** host profile updated at `~/Documents/homelab-host-profile.md` (desktop migration section). AGENTS.md "live system" note refreshed to 2026-12-14 / KDE Wayland.
+
+Generated with Big Pickle by OpenCode
