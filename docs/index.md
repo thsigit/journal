@@ -19,37 +19,48 @@ hide:
   <h2>Latest Highlights</h2>
   <div class="cb-featured__grid">
     <div class="cb-card">
-      <a href="2026-12-14-switch-workstation-desktop-xfce-to-kde-plasma/">Switch Workstation Desktop from XFCE to KDE Plasma 6 (Wayland Default)</a>
+      <a href="2026-12-15-kde-plasma-6-performance-optimisation/">KDE Plasma 6 Performance Optimisation: KWin Effects, Splash, Session, and Discover Notifier</a>
+      <span class="cb-card__date">2026-12-15</span>
+    </div>
+    <div class="cb-card">
+      <a href="2026-12-14-restore-open-webui-firefox-vaapi-after-disk-resize/">Restore Open WebUI and replace Chrome with Firefox after disk resize (VA-API enabled)</a>
       <span class="cb-card__date">2026-12-14</span>
     </div>
     <div class="cb-card">
-      <a href="2026-12-14-restore-open-webui-firefox-vaapi-after-disk-resize/">Restore Open WebUI and Replace Chrome with Firefox After Disk Resize (VA-API Enabled)</a>
+      <a href="2026-12-14-switch-workstation-desktop-xfce-to-kde-plasma/">Switch workstation desktop from XFCE to KDE Plasma 6 (Wayland default)</a>
       <span class="cb-card__date">2026-12-14</span>
     </div>
     <div class="cb-card">
-      <a href="2026-12-12-node-upgrade-disk-pressure-nix-move-attempt/">Node 22 Upgrade, Disk Pressure, and a Failed /nix Relocation Attempt</a>
-      <span class="cb-card__date">2026-12-12</span>
-    </div>
-    <div class="cb-card">
-      <a href="2026-12-09-chrome-heat-pinned-governor-software-rendered-tab/">Chrome Heat: a Pinned Governor and a Software-Rendered Tab</a>
-      <span class="cb-card__date">2026-12-09</span>
+      <a href="2026-12-14-kde-plasma-6-catppuccin-theme-deskflow-sddm/">KDE Plasma 6 Catppuccin Theme, Deskflow Clipboard, and SDDM QML Dependencies</a>
+      <span class="cb-card__date">2026-12-14</span>
     </div>
   </div>
 </section>
 <section class="cb-latest" id="latest">
   <h2>More Recent Posts</h2>
   <ul>
+    <li><a href="2026-12-12-node-upgrade-disk-pressure-nix-move-attempt/">Node 22 upgrade, disk pressure, and a failed /nix bind move (reverted)</a></li>
+    <li><a href="2026-12-09-chrome-heat-pinned-governor-software-rendered-tab/">Chrome Heat on Portege R30-C: a Pinned Governor and a Software-Rendered Tab</a></li>
     <li><a href="2026-12-04-the-copy-that-never-reached-the-clipboard/">The Copy That Never Reached the Clipboard (or: OSC 52, a Missing xsel, and a Repo With One Branch Too Many)</a></li>
     <li><a href="2026-12-03-six-survivors-out-of-ten-monitoring-stack/">Six Survivors Out of Ten (or: A Monitoring Stack That Fits on a Laptop)</a></li>
     <li><a href="2026-11-30-the-credential-cleanup-that-cleaned-too-well/">Four Hosts, One Broken Key (or: The Credential Cleanup That Cleaned Too Well)</a></li>
     <li><a href="2026-11-30-the-opencode-store-finally-stopped-multiplying-itself/">One Canonical Remote Per Store (or: The OpenCode Store Finally Stopped Multiplying Itself)</a></li>
-    <li><a href="2026-11-29-the-model-that-answers-but-does-not-obey/">The Model That Answers but Does Not Obey (or: Pinned Wheels, Two-Hour Queues, and a 7B That Will Not Call a Tool)</a></li>
-    <li><a href="2026-11-28-the-session-that-would-not-stay-dead/">Remote Start, Remote Stop, and an Operator Flow (or: The Session That Would Not Stay Dead)</a></li>
   </ul>
 </section>
 <section class="cb-series" id="series">
   <h2>Series Archive</h2>
   <div class="cb-series__list">
+    <details class="cb-series__item">
+      <summary class="cb-series__summary">
+        <span class="cb-series__name">Switch workstation desktop from XFCE to KDE Plasma 6</span>
+        <span class="cb-series__count">3 parts</span>
+      </summary>
+      <ul class="cb-series__parts">
+        <li><a href="2026-12-14-switch-workstation-desktop-xfce-to-kde-plasma/">Switch workstation desktop from XFCE to KDE Plasma 6 (Wayland default)</a></li>
+        <li><a href="2026-12-14-kde-plasma-6-catppuccin-theme-deskflow-sddm/">KDE Plasma 6 Catppuccin Theme, Deskflow Clipboard, and SDDM QML Dependencies</a></li>
+        <li><a href="2026-12-15-kde-plasma-6-performance-optimisation/">KDE Plasma 6 Performance Optimisation: KWin Effects, Splash, Session, and Discover Notifier</a></li>
+      </ul>
+    </details>
     <details class="cb-series__item">
       <summary class="cb-series__summary">
         <span class="cb-series__name">Kaggle Ephemeral LLM</span>
