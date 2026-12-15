@@ -19,6 +19,10 @@ hide:
   <h2>Latest Highlights</h2>
   <div class="cb-featured__grid">
     <div class="cb-card">
+      <a href="2026-12-16-three-skills-for-the-free-model-shelf/">Three Skills for the Free Model Shelf</a>
+      <span class="cb-card__date">2026-12-16</span>
+    </div>
+    <div class="cb-card">
       <a href="2026-12-15-fwupd-secure-boot-2023-certificates/">fwupd Secure Boot 2023 Certificates on a 2018 Toshiba Firmware</a>
       <span class="cb-card__date">2026-12-15</span>
     </div>
@@ -30,21 +34,17 @@ hide:
       <a href="2026-12-14-restore-open-webui-firefox-vaapi-after-disk-resize/">Restore Open WebUI and replace Chrome with Firefox after disk resize (VA-API enabled)</a>
       <span class="cb-card__date">2026-12-14</span>
     </div>
-    <div class="cb-card">
-      <a href="2026-12-14-switch-workstation-desktop-xfce-to-kde-plasma/">Switch workstation desktop from XFCE to KDE Plasma 6 (Wayland default)</a>
-      <span class="cb-card__date">2026-12-14</span>
-    </div>
   </div>
 </section>
 <section class="cb-latest" id="latest">
   <h2>More Recent Posts</h2>
   <ul>
+    <li><a href="2026-12-14-switch-workstation-desktop-xfce-to-kde-plasma/">Switch workstation desktop from XFCE to KDE Plasma 6 (Wayland default)</a></li>
     <li><a href="2026-12-14-kde-plasma-6-catppuccin-theme-deskflow-sddm/">KDE Plasma 6 Catppuccin Theme, Deskflow Clipboard, and SDDM QML Dependencies</a></li>
     <li><a href="2026-12-12-node-upgrade-disk-pressure-nix-move-attempt/">Node 22 upgrade, disk pressure, and a failed /nix bind move (reverted)</a></li>
     <li><a href="2026-12-09-chrome-heat-pinned-governor-software-rendered-tab/">Chrome Heat on Portege R30-C: a Pinned Governor and a Software-Rendered Tab</a></li>
     <li><a href="2026-12-04-the-copy-that-never-reached-the-clipboard/">The Copy That Never Reached the Clipboard (or: OSC 52, a Missing xsel, and a Repo With One Branch Too Many)</a></li>
     <li><a href="2026-12-03-six-survivors-out-of-ten-monitoring-stack/">Six Survivors Out of Ten (or: A Monitoring Stack That Fits on a Laptop)</a></li>
-    <li><a href="2026-11-30-the-credential-cleanup-that-cleaned-too-well/">Four Hosts, One Broken Key (or: The Credential Cleanup That Cleaned Too Well)</a></li>
   </ul>
 </section>
 <section class="cb-series" id="series">
