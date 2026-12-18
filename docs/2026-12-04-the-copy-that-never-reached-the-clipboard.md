@@ -1,3 +1,25 @@
+---
+title: "The Copy That Never Reached the Clipboard (or: OSC 52, a Missing xsel, and a Repo With One Branch Too Many)"
+date: 2026-12-04
+tags:
+  - opencode
+  - clipboard
+  - xfce4-terminal
+  - vte
+  - osc52
+  - xsel
+  - xclip
+  - nixos
+  - git
+  - workflow
+nav:
+  series: "Clipboard on the NixOS workstation"
+  part: 1
+  next:
+    title: "Deskflow Clipboard: The libportal 0.11 Override, Reinforced by an Empirical Test"
+    slug: 2026-12-18-deskflow-clipboard-libportal-override-empirical-test
+---
+
 # The Copy That Never Reached the Clipboard (or: OSC 52, a Missing xsel, and a Repo With One Branch Too Many)
 
 **Date:** 2026-12-04  

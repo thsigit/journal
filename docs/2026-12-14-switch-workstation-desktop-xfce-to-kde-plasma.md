@@ -16,7 +16,7 @@ nav:
   series: "Switch workstation desktop from XFCE to KDE Plasma 6"
   part: 1
   next:
-    title: "KDE Plasma 6 Catppuccin Theme, Deskflow Clipboard, and SDDM QML Dependencies"
+    title: "KDE Plasma 6 Catppuccin Theme and SDDM QML Dependencies"
     slug: 2026-12-14-kde-plasma-6-catppuccin-theme-deskflow-sddm
 ---
 
