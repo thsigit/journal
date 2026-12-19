@@ -19,6 +19,10 @@ hide:
   <h2>Latest Highlights</h2>
   <div class="cb-featured__grid">
     <div class="cb-card">
+      <a href="2026-12-19-every-listed-model-actually-works/">The Model Picker, Pruned Honest (or: Every Listed Model Actually Works)</a>
+      <span class="cb-card__date">2026-12-19</span>
+    </div>
+    <div class="cb-card">
       <a href="2026-12-18-homelab-home-arpa-tls-stale-ca-trust/">homelab.home.arpa TLS Broken by Stale Committed CA</a>
       <span class="cb-card__date">2026-12-18</span>
     </div>
@@ -30,21 +34,17 @@ hide:
       <a href="2026-12-18-google-drive-video-helper-firefox-esr-switch/">Google Drive Video Helper: Switching to Firefox ESR for Signing-Free Install</a>
       <span class="cb-card__date">2026-12-18</span>
     </div>
-    <div class="cb-card">
-      <a href="2026-12-17-rea-setup-and-draft-acpi-override-for-portege-bios-error/">REA Setup on OpenCode and a Draft ACPI Override for a Portege BIOS Error</a>
-      <span class="cb-card__date">2026-12-17</span>
-    </div>
   </div>
 </section>
 <section class="cb-latest" id="latest">
   <h2>More Recent Posts</h2>
   <ul>
+    <li><a href="2026-12-17-rea-setup-and-draft-acpi-override-for-portege-bios-error/">REA Setup on OpenCode and a Draft ACPI Override for a Portege BIOS Error</a></li>
     <li><a href="2026-12-16-openrgb-on-a-laptop-with-no-rgb-hardware/">OpenRGB on a Laptop With No RGB Hardware - and the Display Colour Tweaks That Applied</a></li>
     <li><a href="2026-12-16-three-skills-for-the-free-model-shelf/">Three Skills for the Free Model Shelf</a></li>
     <li><a href="2026-12-16-google-drive-video-helper-firefox-drive-video-fix/">Google Drive Video Helper: Making Google Drive Videos Play in Firefox</a></li>
     <li><a href="2026-12-15-fwupd-secure-boot-2023-certificates/">fwupd Secure Boot 2023 Certificates on a 2018 Toshiba Firmware</a></li>
     <li><a href="2026-12-15-kde-plasma-6-performance-optimisation/">KDE Plasma 6 Performance Optimisation: KWin Effects, Splash, Session, and Discover Notifier</a></li>
-    <li><a href="2026-12-14-restore-open-webui-firefox-vaapi-after-disk-resize/">Restore Open WebUI and replace Chrome with Firefox after disk resize (VA-API enabled)</a></li>
   </ul>
 </section>
 <section class="cb-series" id="series">
