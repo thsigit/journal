@@ -3,19 +3,17 @@
 # HTML to the gh-pages branch of origin.
 #
 # GitHub Pages serves the prebuilt site as-is (we do NOT use Jekyll, hence
-# .nojekyll). The nix-journal repo's `main` branch keeps the source
+# .nojekyll). The journal repo's `main` branch keeps the source
 # (docs/, zensical.toml, overrides/); gh-pages keeps only built output.
 #
-# The GitHub repo is published as a <user>.github.io user site, so it is
-# served at the domain ROOT (https://thsigit.github.io/), not under a
-# /nix-journal/ subpath. zensical's internal theme emits root-absolute links
-# (/reports/, /2026-.../), which only resolve correctly under root serving.
-# The build for publishing therefore overrides site_url to the root URL (via a
-# temporary config copy). The local build (systemd / manual) keeps the config's
-# own site_url (journal.home.arpa) and also serves at root.
+# The GitHub repo is published as a project site, served under the
+# /journal/ subpath (https://thsigit.github.io/journal/). The build for
+# publishing therefore overrides site_url to that URL (via a temporary
+# config copy). The local build (systemd / manual) keeps the config's own
+# site_url (homelab.home.arpa/journal).
 #
 # IMPORTANT: the publish build writes to a throwaway dir, never to the live
-# /srv/www/nix-journal, and publish.sh does not touch the local public dir at
+# /srv/www/journal, and publish.sh does not touch the local public dir at
 # all. zensical-build-journal.service owns it (rsync -a --delete from the
 # repo-local site/); this script's build carries the gh-pages site_url and would
 # corrupt the local canonicals.
@@ -29,7 +27,7 @@ cd "$REPO_DIR"
 NO_BUILD=0
 [[ "${1:-}" == "--no-build" ]] && NO_BUILD=1
 
-GH_SITE_URL="https://thsigit.github.io/nix-journal/"
+GH_SITE_URL="https://thsigit.github.io/journal/"
 BUILD_OUT="$REPO_DIR/.publish_tmp"
 
 WT=""
@@ -120,7 +118,7 @@ if [[ ! -d "$SRC" ]]; then
 fi
 
 # The local preview at homelab.home.arpa/journal is NOT updated here.
-# zensical-build-journal.service owns /srv/www/nix-journal and rebuilds it from
+# zensical-build-journal.service owns /srv/www/journal and rebuilds it from
 # source with the local site_url. This script's build carries the GitHub Pages
 # site_url, so copying it in would replace every canonical with the gh-pages one
 # -- and the service's `rsync -a --delete` would then wipe it anyway.
@@ -172,7 +170,7 @@ touch "$WT/.nojekyll"
 # above deletes every old path. GitHub Pages serves /404.html for ANY missing
 # URL, so injecting the old->new map into the built 404.html rescues all 186
 # renamed URLs with one file instead of keeping stale copies of every post.
-# The local /srv/www/nix-journal is deliberately not touched. Old renamed slugs
+# The local /srv/www/journal is deliberately not touched. Old renamed slugs
 # resolve there only if they are still in the source docs/; since the rename in
 # 1185257 they are not, so /journal/<old-slug>/ is a local 404. That is the
 # intended trade: the local preview mirrors source, and the gh-pages 404 map is
