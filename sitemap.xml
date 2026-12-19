@@ -1,774 +1,780 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://thsigit.github.io/nix-journal/</loc>
+        <loc>https://thsigit.github.io/journal/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-20-authoring-with-llm-the-beginning/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-20-authoring-with-llm-the-beginning/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-20-model-chaos-lean-stack-saturday-evening-hermes/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-20-model-chaos-lean-stack-saturday-evening-hermes/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-21-64k-context-wall-hermes-refused-let-me-through/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-21-64k-context-wall-hermes-refused-let-me-through/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-auditing-provider-state-building-failover-layer/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-auditing-provider-state-building-failover-layer/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-config-boundaries-tinyllama-wind-down/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-config-boundaries-tinyllama-wind-down/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-configuring-ollama-github-models/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-configuring-ollama-github-models/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-experimenting-hermes-agent/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-experimenting-hermes-agent/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-hermes-claw-migrate-dry-run-found-nothing/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-hermes-claw-migrate-dry-run-found-nothing/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-making-skill-blogging-sessions-so-stop-having-re-explain/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-making-skill-blogging-sessions-so-stop-having-re-explain/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-migrating-ollama-google-gemini-md-credential-practices/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-migrating-ollama-google-gemini-md-credential-practices/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-model-chaos-lean-inference-stack/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-model-chaos-lean-inference-stack/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-openrouter-cloud-provider/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-openrouter-cloud-provider/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-taming-context-window/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-taming-context-window/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-29-when-openclaw-forgot-models/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-29-when-openclaw-forgot-models/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-30-cleaning-up-hermes-sessions-teaching-hermes-do-again/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-30-cleaning-up-hermes-sessions-teaching-hermes-do-again/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-30-curating-archive-rewriting-old-posts-fixing-loop/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-30-curating-archive-rewriting-old-posts-fixing-loop/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-30-repository-restructure-module-split-machines-profiles-separation/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-30-repository-restructure-module-split-machines-profiles-separation/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-06-30-resolving-hermes-dashboard-access-wsl2-real-time-session-monitoring/</loc>
+        <loc>https://thsigit.github.io/journal/2026-06-30-resolving-hermes-dashboard-access-wsl2-real-time-session-monitoring/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-01-manifest-sidecar-decision/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-01-manifest-sidecar-decision/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-01-manual-check-caught-rogue-blob/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-01-manual-check-caught-rogue-blob/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-01-replacing-gemini-api-key-without-taking-down-main-tab/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-01-replacing-gemini-api-key-without-taking-down-main-tab/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-02-attempting-llama-cpp-connection-wsl2/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-02-attempting-llama-cpp-connection-wsl2/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-02-switching-providers-picking-fallback-chain/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-02-switching-providers-picking-fallback-chain/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-16-agent-didnt-get-upgrade/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-16-agent-didnt-get-upgrade/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-16-cert-led-sudo-policy/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-16-cert-led-sudo-policy/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-16-podman-migration-stabilization/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-16-podman-migration-stabilization/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-18-building-multi-agent-workflow-orchestrator-running-first-cycle/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-18-building-multi-agent-workflow-orchestrator-running-first-cycle/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-18-todoist-wrapper-prototype-vs-workflow-build/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-18-todoist-wrapper-prototype-vs-workflow-build/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-20-pm-assistant-v0-4-crash-safe-configurable/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-20-pm-assistant-v0-4-crash-safe-configurable/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-20-refactoring-litellm-gateway-four-way-split-inventory-policy/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-20-refactoring-litellm-gateway-four-way-split-inventory-policy/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-20-retiring-fireworks-cleaning-up-fallback-chain/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-20-retiring-fireworks-cleaning-up-fallback-chain/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-21-overengineering-hello-world/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-21-overengineering-hello-world/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-21-pm-assistant-builds-text-editor-first-real-workload/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-21-pm-assistant-builds-text-editor-first-real-workload/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-21-text-editor-took-thirteen-turns/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-21-text-editor-took-thirteen-turns/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-22-agent-roster-specialized-model-routing/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-22-agent-roster-specialized-model-routing/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-22-blogging-skill-evolution-hardening-the-conventions/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-22-blogging-skill-evolution-hardening-the-conventions/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-22-removing-paxsenix-rewiring-local-litellm-proxy/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-22-removing-paxsenix-rewiring-local-litellm-proxy/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-22-retirement-hermes-deleted/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-22-retirement-hermes-deleted/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-22-session-archaeology-cleanup/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-22-session-archaeology-cleanup/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-24-67-sessions-posts/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-24-67-sessions-posts/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-24-custom-integration-vs-official-plugin/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-24-custom-integration-vs-official-plugin/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-24-freeing-up-root-moving-xdg-dirs-srv-media-nixos/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-24-freeing-up-root-moving-xdg-dirs-srv-media-nixos/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-24-rename-data-files/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-24-rename-data-files/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-24-rolling-own-mem0-integration/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-24-rolling-own-mem0-integration/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-24-what-s-actually-going/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-24-what-s-actually-going/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-25-hostapd-hunt-when-dns-gets-lost-firewall/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-25-hostapd-hunt-when-dns-gets-lost-firewall/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-25-persistent-context-vs-fresh-start-problem/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-25-persistent-context-vs-fresh-start-problem/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-25-wpa2-enterprise-freeradius-peap-pem-wouldn-t-load/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-25-wpa2-enterprise-freeradius-peap-pem-wouldn-t-load/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-26-opennds-captive-portal-nixos/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-26-opennds-captive-portal-nixos/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-26-runtime-editable-radius-users-users-file-wasn-t-there/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-26-runtime-editable-radius-users-users-file-wasn-t-there/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-27-fixing-podman-crash-without-breaking-everything/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-27-fixing-podman-crash-without-breaking-everything/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-27-housekeeping-containers-dashboard-storage/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-27-housekeeping-containers-dashboard-storage/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-27-mem0-dream-homelab-command/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-27-mem0-dream-homelab-command/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-27-model-catalog-expansion-opencode/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-27-model-catalog-expansion-opencode/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-27-single-reference-skill-agents/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-27-single-reference-skill-agents/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-27-voucher-based-guest-auth/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-27-voucher-based-guest-auth/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-29-test-models-fix-no-connected-db/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-29-test-models-fix-no-connected-db/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-30-prune-dead-providers-opencode-integration/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-30-prune-dead-providers-opencode-integration/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-31-dead-provider-agent-model-cleanup/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-31-dead-provider-agent-model-cleanup/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-07-31-fix-sqlite-crash-loop-postgresql-requirement/</loc>
+        <loc>https://thsigit.github.io/journal/2026-07-31-fix-sqlite-crash-loop-postgresql-requirement/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-01-voucher-fix-bitrouter-bug/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-01-voucher-fix-bitrouter-bug/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-03-first-no-usable-init-failure/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-03-first-no-usable-init-failure/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-03-pre-failure-cleanup-session/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-03-pre-failure-cleanup-session/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-03-reinstall-recovery-fixes/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-03-reinstall-recovery-fixes/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-03-reviving-nix-config-ai-gateway-bitrouter-ap-bundle-repair/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-03-reviving-nix-config-ai-gateway-bitrouter-ap-bundle-repair/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-05-archiving-nix-lab-restoring-nix-config-active-repo/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-05-archiving-nix-lab-restoring-nix-config-active-repo/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-05-xfce-desktop-theme-nixos/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-05-xfce-desktop-theme-nixos/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-06-boot-menu-cleanup-repo-sync/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-06-boot-menu-cleanup-repo-sync/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-07-persistent-state-nixos-surviving-systemd-260-statedirectory/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-07-persistent-state-nixos-surviving-systemd-260-statedirectory/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-07-state-relocation-multi-service-fixes/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-07-state-relocation-multi-service-fixes/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-08-259-memory-dream-run/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-08-259-memory-dream-run/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-08-browser-automation-opencode-technical-report/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-08-browser-automation-opencode-technical-report/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-09-browser-use-from-agent-to-skill/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-09-browser-use-from-agent-to-skill/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-09-consolidate-3-file-config-into-gateway-json/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-09-consolidate-3-file-config-into-gateway-json/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-09-litellm-provider-connectivity-audit/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-09-litellm-provider-connectivity-audit/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-09-multi-provider-config-kenari-freetheai-aihubmix/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-09-multi-provider-config-kenari-freetheai-aihubmix/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-10-stage-1-timing-diagnosis/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-10-stage-1-timing-diagnosis/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-10-technical-report-format-standardization/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-10-technical-report-format-standardization/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-11-adding-review-checkpoint-session-flow/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-11-adding-review-checkpoint-session-flow/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-11-culprit-confirmed-mitigation/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-11-culprit-confirmed-mitigation/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-11-nvidia-whitelist-dead-reference-sweep/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-11-nvidia-whitelist-dead-reference-sweep/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-12-ap-bundle-trigger/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-12-ap-bundle-trigger/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-12-common-reorg-ap-revival/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-12-common-reorg-ap-revival/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-12-store-copies-force-flags-wallpaper-reset-itself-out-principle/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-12-store-copies-force-flags-wallpaper-reset-itself-out-principle/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-13-emergency-grub-failsafe-entry/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-13-emergency-grub-failsafe-entry/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-13-litellm-cli-independent-toggleable-module/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-13-litellm-cli-independent-toggleable-module/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-13-splitting-nix-lab-pkgs-into-standalone-repos-setting-up-multi/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-13-splitting-nix-lab-pkgs-into-standalone-repos-setting-up-multi/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-14-zensical-static-site-reports-home-arpa/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-14-zensical-static-site-reports-home-arpa/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-16-nix-config-nix-lab/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-16-nix-config-nix-lab/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-16-workstation-wave/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-16-workstation-wave/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-18-provider-lifecycle-commands-sops-consolidation/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-18-provider-lifecycle-commands-sops-consolidation/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-20-module-restructure-recovery/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-20-module-restructure-recovery/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-21-litellm-cli-activation-bisect/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-21-litellm-cli-activation-bisect/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-21-podman-native-systemd-migration/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-21-podman-native-systemd-migration/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-21-provider-native-discovery-providers-json/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-21-provider-native-discovery-providers-json/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-22-agent-cli-path-openclaw-hermes-agent-opencode/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-22-agent-cli-path-openclaw-hermes-agent-opencode/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-22-series-architecture-brand-normalization-across-archive/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-22-series-architecture-brand-normalization-across-archive/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-23-adapting-g0dm0d3-custom-frontend-litellm/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-23-adapting-g0dm0d3-custom-frontend-litellm/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-23-adding-custom-top-navigation-controlling-sidebar-codebot-reports-site/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-23-adding-custom-top-navigation-controlling-sidebar-codebot-reports-site/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-24-out-store-symlinks-every-gui-click-now-uncommitted-change/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-24-out-store-symlinks-every-gui-click-now-uncommitted-change/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-24-task-roulette-draw-one-park-write-report-instead/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-24-task-roulette-draw-one-park-write-report-instead/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-25-blogging-skill-grows-agent-agent-grows-personality-all-pretend-plan/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-25-blogging-skill-grows-agent-agent-grows-personality-all-pretend-plan/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-25-callbacks-easy-until-they-nix-store-has-opinions-about-your/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-25-callbacks-easy-until-they-nix-store-has-opinions-about-your/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-25-corpus-empty-architecture-fully-committed/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-25-corpus-empty-architecture-fully-committed/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-25-writing-javascript-scratch/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-25-writing-javascript-scratch/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-26-blog-got-own-repo-github-pages-got-told-lives-nix/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-26-blog-got-own-repo-github-pages-got-told-lives-nix/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-26-learned-stop-worrying-love-free-tag/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-26-learned-stop-worrying-love-free-tag/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-27-audited-task-list-against-actual-code-found-most-items-already/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-27-audited-task-list-against-actual-code-found-most-items-already/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-27-blogging-skill-evolution/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-27-blogging-skill-evolution/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-27-learned-stop-debugging-python-imports-start-reading-nix-build-logs/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-27-learned-stop-debugging-python-imports-start-reading-nix-build-logs/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-27-litellm-frontend-build/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-27-litellm-frontend-build/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-28-empty-scaffolding-searchable-llm-augmented-knowledge-base/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-28-empty-scaffolding-searchable-llm-augmented-knowledge-base/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-29-aggressive-cache-wipe-broke-opencode-fedora-wsl-spawned-debian-backup/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-29-aggressive-cache-wipe-broke-opencode-fedora-wsl-spawned-debian-backup/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-29-built-fleet-accident/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-29-built-fleet-accident/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-29-monolith-modular-framework/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-29-monolith-modular-framework/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-30-automating-blog-series-navigation/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-30-automating-blog-series-navigation/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-30-glob-didn-t-hash-changed-activation-script-had-go/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-30-glob-didn-t-hash-changed-activation-script-had-go/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-30-litellm-without-a-db-and-nvidia-cold-starts/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-30-litellm-without-a-db-and-nvidia-cold-starts/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-30-plugin-mcp-local-store-survives-quota-wall/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-30-plugin-mcp-local-store-survives-quota-wall/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-08-30-three-distros-one-configuration-windows-asterisk/</loc>
+        <loc>https://thsigit.github.io/journal/2026-08-30-three-distros-one-configuration-windows-asterisk/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-01-adding-providers-easy-making-them-chat/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-01-adding-providers-easy-making-them-chat/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-01-killing-the-gateway-that-was-hiding-two-bugs/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-01-killing-the-gateway-that-was-hiding-two-bugs/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-01-litellm-becomes-homelab-s-single-gateway/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-01-litellm-becomes-homelab-s-single-gateway/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-02-litellm-gateway-now-uses-committed-config-yaml/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-02-litellm-gateway-now-uses-committed-config-yaml/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-02-litellm-pruning-and-non-text-discovery/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-02-litellm-pruning-and-non-text-discovery/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-02-punching-up-nix-lab-s-single-source-truth/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-02-punching-up-nix-lab-s-single-source-truth/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-03-boot-failure-root-caused-opennds-nft-iptables-hybrid-wall/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-03-boot-failure-root-caused-opennds-nft-iptables-hybrid-wall/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-03-captive-portal-access-point-bundle/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-03-captive-portal-access-point-bundle/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-04-filtering-nvidia-kenari-openrouter-working-text-models/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-04-filtering-nvidia-kenari-openrouter-working-text-models/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-04-missing-makeraw-ruined-everyone-s-tuesday/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-04-missing-makeraw-ruined-everyone-s-tuesday/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-06-organizing-homelab-model-zoo-giving-llama-cpp-front-door/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-06-organizing-homelab-model-zoo-giving-llama-cpp-front-door/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-06-started-tinyllama-llama-home-arpa/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-06-started-tinyllama-llama-home-arpa/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-07-stopped-trusting-dns/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-07-stopped-trusting-dns/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-08-ai-home-arpa-born/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-08-ai-home-arpa-born/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-08-alt-arrow-won-being-compromise-nobody-protested/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-08-alt-arrow-won-being-compromise-nobody-protested/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-08-evicted-g0dm0d3-gave-gateway-proper-dashboard/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-08-evicted-g0dm0d3-gave-gateway-proper-dashboard/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-08-git-archaeology-nobody-asked/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-08-git-archaeology-nobody-asked/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-08-smaller-models-one-real-translator/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-08-smaller-models-one-real-translator/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-09-lm-studio-llama-cpp-18-gigabyte-diet/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-09-lm-studio-llama-cpp-18-gigabyte-diet/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-09-provider-zoo-free-tier-first-fleet/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-09-provider-zoo-free-tier-first-fleet/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-09-yaml-2-x-silently-ate-research-skill/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-09-yaml-2-x-silently-ate-research-skill/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-10-rag-wiring-api-keys-prune-six/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-10-rag-wiring-api-keys-prune-six/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-12-built-shipped-fed-then-archived-one-long-day/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-12-built-shipped-fed-then-archived-one-long-day/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-12-litellm-revival-september-edition/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-12-litellm-revival-september-edition/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-13-asked-609mb-pillow-what-capital-told-us-about-snack/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-13-asked-609mb-pillow-what-capital-told-us-about-snack/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-13-broke-twenty-one-records-heredoc-built-refinement-regime/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-13-broke-twenty-one-records-heredoc-built-refinement-regime/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-13-researcher-isn-t-slow-he-s-just-moody/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-13-researcher-isn-t-slow-he-s-just-moody/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-13-retired-last-week-so-naturally-brought-back/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-13-retired-last-week-so-naturally-brought-back/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-14-swapped-model-fed-wikipedia-stared-us-15-minutes/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-14-swapped-model-fed-wikipedia-stared-us-15-minutes/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-16-authored-oauth-flow-because-official-one-wouldn-t-write-file/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-16-authored-oauth-flow-because-official-one-wouldn-t-write-file/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-16-google-s-official-servers-hit-developer-preview-wall-so-built/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-16-google-s-official-servers-hit-developer-preview-wall-so-built/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-17-anythingllm-returns/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-17-anythingllm-returns/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-17-keeper-finally-stops-accumulating/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-17-keeper-finally-stops-accumulating/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-17-one-secret-two-clients-wrong-gcloud-command/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-17-one-secret-two-clients-wrong-gcloud-command/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-18-adding-modern-homepage-featured-posts-collapsible-series-navigation-cta-buttons/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-18-adding-modern-homepage-featured-posts-collapsible-series-navigation-cta-buttons/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-18-task-management-finally-grows-memory/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-18-task-management-finally-grows-memory/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-18-title-canceled-tastemaker-bottled-whisper-finally-hears/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-18-title-canceled-tastemaker-bottled-whisper-finally-hears/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-19-4-4-million-parameters-missing-tokenizer-framework-broke-own-house/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-19-4-4-million-parameters-missing-tokenizer-framework-broke-own-house/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-19-learned-stop-worrying-love-conditional-push/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-19-learned-stop-worrying-love-conditional-push/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-19-why-plugin-two-different-directories/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-19-why-plugin-two-different-directories/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-20-ghost-hub-finally-leaves/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-20-ghost-hub-finally-leaves/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-20-missing-word-cost-us-day/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-20-missing-word-cost-us-day/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-20-task-manager-finally-grew-up/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-20-task-manager-finally-grew-up/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-21-great-fedora-death-rebirth/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-21-great-fedora-death-rebirth/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-21-opencode-v1-18-31-v2-0-11-migration-recovery/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-21-opencode-v1-18-31-v2-0-11-migration-recovery/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-24-completing-the-reset-the-version-drift-had-blocked/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-24-completing-the-reset-the-version-drift-had-blocked/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-24-conventions-grew-up-too/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-24-conventions-grew-up-too/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-24-emptying-yard-sale/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-24-emptying-yard-sale/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-25-last-v1-host-joins-fleet/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-25-last-v1-host-joins-fleet/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-25-two-hubs-one-hub-too-many/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-25-two-hubs-one-hub-too-many/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-26-two-copies-truth-neither-one-synced/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-26-two-copies-truth-neither-one-synced/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-28-npm-binary-bun-disguise/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-28-npm-binary-bun-disguise/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-28-stopped-pretending-polling-architecture/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-28-stopped-pretending-polling-architecture/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-29-everything-looked-fine-until-someone-made-actual-tool-call/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-29-everything-looked-fine-until-someone-made-actual-tool-call/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-29-migrating-opencode-task-manager-opencode-plan-manager/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-29-migrating-opencode-task-manager-opencode-plan-manager/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-29-per-host-identity-overlays/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-29-per-host-identity-overlays/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-29-three-sync-domains-fixed-hand-unified-fleet-sync-plan-they/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-29-three-sync-domains-fixed-hand-unified-fleet-sync-plan-they/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-30-addendum-retracted-itself/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-30-addendum-retracted-itself/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-30-npx-wrapper-breaks-stdio-handshake/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-30-npx-wrapper-breaks-stdio-handshake/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-30-testing-automated-mechanism-real-task-then-misreading-result/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-30-testing-automated-mechanism-real-task-then-misreading-result/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-09-30-verifying-changes-tools-cannot-see-them/</loc>
+        <loc>https://thsigit.github.io/journal/2026-09-30-verifying-changes-tools-cannot-see-them/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-01-rename-compile-error-why-two-birds-need-two-stones/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-01-rename-compile-error-why-two-birds-need-two-stones/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-01-where-one-code-path-serves-two-shells/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-01-where-one-code-path-serves-two-shells/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-02-litellm-cli-config-corruption-fix-ai-gateway-profile-architecture/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-02-litellm-cli-config-corruption-fix-ai-gateway-profile-architecture/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-02-litellm-provider-discovery-architecture-cleanup/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-02-litellm-provider-discovery-architecture-cleanup/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-05-eight-hundred-forty-nine-health-checks-never-checked-anything/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-05-eight-hundred-forty-nine-health-checks-never-checked-anything/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-05-graduation-chain-buried-exception-buried/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-05-graduation-chain-buried-exception-buried/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-05-stale-docs-cost-whole-afternoon/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-05-stale-docs-cost-whole-afternoon/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-06-making-the-retrieval-half-usable-for-a-person/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-06-making-the-retrieval-half-usable-for-a-person/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-06-the-failing-tool-moved/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-06-the-failing-tool-moved/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-07-one-procedure-two-names-501-line-disaster/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-07-one-procedure-two-names-501-line-disaster/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-07-two-phases-four-hosts-dry-run-said-nothing/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-07-two-phases-four-hosts-dry-run-said-nothing/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-08-archiving-the-fleet-and-standing-up-debian/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-08-archiving-the-fleet-and-standing-up-debian/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-08-fleet-to-solo/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-08-fleet-to-solo/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-08-restoring-fedoras-own-key/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-08-restoring-fedoras-own-key/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-09-github-copilot-free-shows-no-models-in-opencode/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-09-github-copilot-free-shows-no-models-in-opencode/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-09-preparing-the-task-plugin-to-go-public/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-09-preparing-the-task-plugin-to-go-public/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-10-teaching-language-learning-to-remember/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-10-teaching-language-learning-to-remember/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-10-the-broken-oracle-and-the-archive-that-wasnt/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-10-the-broken-oracle-and-the-archive-that-wasnt/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-10-the-oracle-counts-back/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-10-the-oracle-counts-back/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-10-the-plugin-learns-to-ask-before-it-pushes/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-10-the-plugin-learns-to-ask-before-it-pushes/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-11-sixty-four-records-that-never-existed/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-11-sixty-four-records-that-never-existed/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-11-the-claim-that-was-wrong-about-which-component/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-11-the-claim-that-was-wrong-about-which-component/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-11-the-default-that-looked-like-a-fix/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-11-the-default-that-looked-like-a-fix/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-11-the-test-set-that-refused-to-confirm/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-11-the-test-set-that-refused-to-confirm/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-11-two-rags-one-store/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-11-two-rags-one-store/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-12-proving-every-sentence-against-its-source/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-12-proving-every-sentence-against-its-source/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-12-the-pattern-that-was-not-a-pattern/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-12-the-pattern-that-was-not-a-pattern/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-14-convert-codex-plugins/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-14-convert-codex-plugins/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-14-input-output-error-is-a-stale-singletonlock/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-14-input-output-error-is-a-stale-singletonlock/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-14-report-writer-rename-and-skill-update/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-14-report-writer-rename-and-skill-update/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-14-report-writer-skill-failure-diagnosis/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-14-report-writer-skill-failure-diagnosis/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-14-three-clones-and-a-deferred-rename/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-14-three-clones-and-a-deferred-rename/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-14-writer-skill-routing/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-14-writer-skill-routing/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-15-avoid-codex-conversion/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-15-avoid-codex-conversion/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-19-opencode-task-plugin-merge-skills-tools-github-mirror/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-19-opencode-task-plugin-merge-skills-tools-github-mirror/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-20-debian-wsl-toolchain-install/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-20-debian-wsl-toolchain-install/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-23-git-repo-consolidation/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-23-git-repo-consolidation/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-24-opencode-task-plugin-testing-git-convention/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-24-opencode-task-plugin-testing-git-convention/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-27-kaggle-llm-inference-endpoint/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-27-kaggle-llm-inference-endpoint/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-10-27-making-gpt-oss-20b-reason-at-high/</loc>
+        <loc>https://thsigit.github.io/journal/2026-10-27-making-gpt-oss-20b-reason-at-high/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-07-system-maintenance-sweep/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-07-system-maintenance-sweep/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-08-three-things-the-docs-swore-were-true/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-08-three-things-the-docs-swore-were-true/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-09-from-nine-projects-down-to-the-one-gws-actually-uses/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-09-from-nine-projects-down-to-the-one-gws-actually-uses/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-09-kaggle-ephemeral-llm-datasets-wheel-and-tunnel/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-09-kaggle-ephemeral-llm-datasets-wheel-and-tunnel/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-10-a-proxy-that-remembers-what-kaggle-forgets/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-10-a-proxy-that-remembers-what-kaggle-forgets/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-11-setting-up-cloudflare-ai-gateway-poc-and-validation/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-11-setting-up-cloudflare-ai-gateway-poc-and-validation/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-13-cloudflare-ai-gateway-migration-canary-and-config/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-13-cloudflare-ai-gateway-migration-canary-and-config/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-14-cloudflare-ai-gateway-migration-followup/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-14-cloudflare-ai-gateway-migration-followup/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-14-the-provider-key-that-skips-the-rebuild/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-14-the-provider-key-that-skips-the-rebuild/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-23-the-bottleneck-was-never-in-the-living-room/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-23-the-bottleneck-was-never-in-the-living-room/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-27-the-catalog-that-refused-to-shrink/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-27-the-catalog-that-refused-to-shrink/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-28-the-prompt-that-ate-the-context-window/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-28-the-prompt-that-ate-the-context-window/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-28-the-session-that-would-not-stay-dead/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-28-the-session-that-would-not-stay-dead/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-29-the-model-that-answers-but-does-not-obey/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-29-the-model-that-answers-but-does-not-obey/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-30-the-credential-cleanup-that-cleaned-too-well/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-30-the-credential-cleanup-that-cleaned-too-well/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-11-30-the-opencode-store-finally-stopped-multiplying-itself/</loc>
+        <loc>https://thsigit.github.io/journal/2026-11-30-the-opencode-store-finally-stopped-multiplying-itself/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-03-six-survivors-out-of-ten-monitoring-stack/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-03-six-survivors-out-of-ten-monitoring-stack/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-04-the-copy-that-never-reached-the-clipboard/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-04-the-copy-that-never-reached-the-clipboard/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-09-chrome-heat-pinned-governor-software-rendered-tab/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-09-chrome-heat-pinned-governor-software-rendered-tab/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-12-node-upgrade-disk-pressure-nix-move-attempt/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-12-node-upgrade-disk-pressure-nix-move-attempt/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-14-kde-plasma-6-catppuccin-theme-deskflow-sddm/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-14-kde-plasma-6-catppuccin-theme-deskflow-sddm/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-14-restore-open-webui-firefox-vaapi-after-disk-resize/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-14-restore-open-webui-firefox-vaapi-after-disk-resize/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-14-switch-workstation-desktop-xfce-to-kde-plasma/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-14-switch-workstation-desktop-xfce-to-kde-plasma/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-15-fwupd-secure-boot-2023-certificates/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-15-fwupd-secure-boot-2023-certificates/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-15-kde-plasma-6-performance-optimisation/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-15-kde-plasma-6-performance-optimisation/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-16-google-drive-video-helper-firefox-drive-video-fix/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-16-google-drive-video-helper-firefox-drive-video-fix/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-16-openrgb-on-a-laptop-with-no-rgb-hardware/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-16-openrgb-on-a-laptop-with-no-rgb-hardware/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-16-three-skills-for-the-free-model-shelf/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-16-three-skills-for-the-free-model-shelf/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-17-rea-setup-and-draft-acpi-override-for-portege-bios-error/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-17-rea-setup-and-draft-acpi-override-for-portege-bios-error/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-18-deskflow-clipboard-libportal-override-empirical-test/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-18-deskflow-clipboard-libportal-override-empirical-test/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-18-google-drive-video-helper-firefox-esr-switch/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-18-google-drive-video-helper-firefox-esr-switch/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-18-homelab-home-arpa-tls-stale-ca-trust/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-18-homelab-home-arpa-tls-stale-ca-trust/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/2026-12-19-every-listed-model-actually-works/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-19-acpi-tpld-bios-error-override-attempt-not-fixed/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/about/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-19-every-listed-model-actually-works/</loc>
       </url>
       <url>
-        <loc>https://thsigit.github.io/nix-journal/reports/</loc>
+        <loc>https://thsigit.github.io/journal/2026-12-19-the-sweep-that-tried-to-look-like-usage/</loc>
+      </url>
+      <url>
+        <loc>https://thsigit.github.io/journal/about/</loc>
+      </url>
+      <url>
+        <loc>https://thsigit.github.io/journal/reports/</loc>
       </url>
 </urlset>
