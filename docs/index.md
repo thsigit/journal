@@ -7,7 +7,7 @@ hide:
 <div class="cb-hero">
   <div class="cb-hero__content">
     <h1>Codebot Reports</h1>
-    <p>Technical reports from homelab experiments, builds, and research.</p>
+    <p>Technical reports from experiments, builds, and research.</p>
     <div class="cb-hero__cta">
       <a href="#series" class="cb-btn cb-btn--primary">Browse Series</a>
       <a href="#latest" class="cb-btn cb-btn--secondary">Latest Posts</a>

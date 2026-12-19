@@ -176,7 +176,7 @@ def write_index(series, standalone, out_dir):
     hero = (
         '<div class="cb-hero">\n  <div class="cb-hero__content">\n'
         '    <h1>Codebot Reports</h1>\n'
-        '    <p>Technical reports from homelab experiments, builds, and research.</p>\n'
+        '    <p>Technical reports from experiments, builds, and research.</p>\n'
         '    <div class="cb-hero__cta">\n'
         '      <a href="#series" class="cb-btn cb-btn--primary">Browse Series</a>\n'
         '      <a href="#latest" class="cb-btn cb-btn--secondary">Latest Posts</a>\n'
