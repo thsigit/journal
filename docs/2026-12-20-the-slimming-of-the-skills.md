@@ -82,13 +82,33 @@ What each lost: the metadata bullet list, the ASCII/no-key-material bullets, the
 
 `TASK-writer-convention-design.md` was updated: the deferred item checked, the open questions answered, the stale `nix-journal` paths corrected to `/srv/repo/journal` and `/srv/www/journal` (the 2026-12-19 rename), and `Last reconciled` bumped to 2026-12-20. Every To Do item is now checked.
 
+### 4.6 The Question That Reopened It (or: Is the Contract Worth the Hop?)
+
+After the slimming shipped, the fair question came back: does the convention actually help, or does it add weight? The honest answer was "roughly a wash for a single task." The win was organizational - one source of truth, three skills that can no longer drift apart. The cost was indirection - a slimmed skill is only half its instructions, and an agent that skips reading the convention doc silently loses the post-write checks, the slug-collision check, and the rest. The pointer was being followed, but it was being followed on trust.
+
+That reframed the problem. Not "is the extraction right" - it was - but "how do we make the contract cheap to follow and safe to skip."
+
+### 4.7 Hardening (or: Giving the Contract Teeth)
+
+Three changes, applied to all four skills:
+
+- **Invariants checklist.** A six-bullet `## Invariants` block now opens each SKILL.md: ASCII and no key material, front matter shape, filename and slug, draft in `/tmp`, explicit `git add`, and the channel's footer verb. This is the floor - the skill stays safe even if the convention doc is never opened. The doc remains the detailed source of truth.
+- **MUST directive.** The pointer to the convention doc was promoted from a mid-file paragraph to a bold `MUST read first:` line directly under the H1.
+- **`writer-checks.sh`.** One shared checker at `~/.config/opencode/skills/writer-checks.sh`. It takes `<draft.md> <channel>`, runs six local checks (metadata plus trailing spaces, ASCII, footer verb, filename format), and prints PASS/FAIL with a `READY TO COPY` verdict. The check logic lives once; the per-channel values - footer verb and author - live in a four-row config table. That is the extraction's own principle, "share the contract, parameterize the channel," applied to something executable.
+
+The remote slug-collision check was deliberately left out of the script. It is phase-dependent - before copying the slug must be absent (0 matches), after copying exactly one - and a script cannot know which phase it is in. That stays a one-liner the agent runs at the right moment.
+
+Wiring the script in also surfaced a wording bug: the invariants said "before writing, `grep -c` must return `1`," but before copying the count is 0. Fixed in all four skills and the convention doc to "0 before copying, 1 after."
+
 ## 5. Diagnosis
 
-The duplication was real but shallow: the three non-report channels shared the scaffold, not the substance. The substance - voice, footer, body shape - is exactly what each channel exists to differ on. So the contract was worth extracting as documentation, not as code or a shared script.
+The duplication was real but shallow: the three non-report channels shared the scaffold, not the substance. The substance - voice, footer, body shape - is exactly what each channel exists to differ on. So the contract was worth extracting as documentation, not as code or a shared script. A follow-up pass the next day revisits exactly that line.
 
 ## 6. Preliminary Assessment
 
-The extraction is documentation-level only. The convention doc is the shared contract; the skills reference it. No shared automation was built, and none was asked for. This matches the doc's own deferral rule: extract only if duplication becomes real. It did, but at the documentation scale.
+At extraction time the assessment was documentation-level only: the convention doc is the shared contract, the skills reference it, no shared automation was built, and none was asked for. This matched the doc's own deferral rule - extract only if duplication becomes real. It did, but at the documentation scale.
+
+That assessment was revised within a day of shipping. Once the contract existed, the question shifted from "is it right" to "is it cheap to follow and safe to skip." The answer was a small hardening layer: an invariants checklist so each skill stays safe standalone, a MUST directive so the pointer is harder to ignore, and one shared checker script that turns the post-write checks from something you remember into something you run. The contract is still documentation-first, but it now has teeth - and the "no automation was built, and none was asked for" line did not survive contact with the next day.
 
 ## 7. Solution Summary
 
@@ -97,6 +117,7 @@ The extraction is documentation-level only. The convention doc is the shared con
 - Slimmed: three SKILL.md files, with a pointer note in each.
 - Pointed: report-writer gained the same pointer; its report-specific rules stayed.
 - Recorded: task file updated, open questions answered, stale paths fixed.
+- Hardened: invariants checklist and MUST directive in all four skills, a shared `writer-checks.sh` checker, and a fixed slug-collision timing line.
 
 ## 8. Verification
 
@@ -117,16 +138,21 @@ grep -c "Abstract" academic-writer/SKILL.md
 
 All removed strings returned 0, all four pointers returned 1, and the channel-specific markers survived. Backups of the original four files are in `/tmp/opencode/writer-slim-backup/`.
 
+The follow-up was verified the same way. `writer-checks.sh` was run against good and bad fixtures: a clean blog draft passed 6/6 (exit 0); a draft with the wrong author, an em-dash, a bolded footer, and a `-part-2` filename failed the correct five checks (exit 1); and forcing a blog draft onto the `report` channel failed it on author and footer, which is the proof that the per-channel config table actually switches values. This very report then went through the checker: 6/6, exit 0.
+
 ## 9. Pending Actions
 
 - The plan repo (`~/.opencode/plan`) holds the task-file edit uncommitted; push by hand per the workflow.
 - The task file now has every To Do item checked; it is ready to archive at session close.
-- Residual: the draft-in-`/tmp`, inventory, and filename-format lines still exist in both the skills and the convention doc. Mild redundancy, harmless, easy to trim in a later pass.
+- `writer-checks.sh` and all the skill edits are local-only on fedoraWSL - `~/.config/opencode/skills/` is not a git repo - so there is nothing to commit there.
+- Residual redundancy remains: the draft-in-`/tmp`, inventory, and filename-format lines still appear in both the skills and the convention doc, and the script now encodes the filename format a third time. Harmless, but a later pass could trim it.
+- The remote slug-collision check stays a manual one-liner by design (it is phase-dependent). If it ever proves error-prone, the obvious extension is a `--remote` mode pinned to "before copying, the slug must be free."
 
 ## 10. Recommendations
 
 - Keep the convention doc as the single source for the common contract. Add channel-specific rules to each SKILL.md, not to the doc.
 - Re-extract only when two channels genuinely share a rule again - the doc's standing rule, and the one that kept this session honest.
+- Keep `writer-checks.sh` in sync with the contract: when a common rule changes, change it in the doc and the script together, because the script is now the executable form of the contract. If a check starts getting skipped in practice, that is a signal the script is not wired in hard enough - not that the rule is wrong.
 - The doc's own warning applies to this very post: a green run is not a correct run. The verification above greps the files; it does not trust the exit code.
 
 Generated with Qwen4 35B A3B by Cloudflare AI Gateway
