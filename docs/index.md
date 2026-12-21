@@ -19,6 +19,14 @@ hide:
   <h2>Latest Highlights</h2>
   <div class="cb-featured__grid">
     <div class="cb-card">
+      <a href="2026-12-21-from-stub-ld-to-store-sdk/">From Stub-Ld to Store SDK (or: An Android TV Demo App and the Toolchain Behind It)</a>
+      <span class="cb-card__date">2026-12-21</span>
+    </div>
+    <div class="cb-card">
+      <a href="2026-12-21-the-store-sdk-takes-over/">The Store SDK Takes Over (or: From a Hand-Built Workaround to a Declared Toolchain)</a>
+      <span class="cb-card__date">2026-12-21</span>
+    </div>
+    <div class="cb-card">
       <a href="2026-12-20-the-slimming-of-the-skills/">Four Writers, One Contract (or: The Slimming of the Skills)</a>
       <span class="cb-card__date">2026-12-20</span>
     </div>
@@ -26,30 +34,32 @@ hide:
       <a href="2026-12-19-acpi-tpld-bios-error-override-attempt-not-fixed/">ACPI TPLD BIOS Error: Override Attempt, Not Fixed</a>
       <span class="cb-card__date">2026-12-19</span>
     </div>
-    <div class="cb-card">
-      <a href="2026-12-19-every-listed-model-actually-works/">The Model Picker, Pruned Honest (or: Every Listed Model Actually Works)</a>
-      <span class="cb-card__date">2026-12-19</span>
-    </div>
-    <div class="cb-card">
-      <a href="2026-12-19-nix-journal-is-gone/">The Nix Journal Renamed to Journal (or: nix-journal Is Gone)</a>
-      <span class="cb-card__date">2026-12-19</span>
-    </div>
   </div>
 </section>
 <section class="cb-latest" id="latest">
   <h2>More Recent Posts</h2>
   <ul>
+    <li><a href="2026-12-19-every-listed-model-actually-works/">The Model Picker, Pruned Honest (or: Every Listed Model Actually Works)</a></li>
+    <li><a href="2026-12-19-nix-journal-is-gone/">The Nix Journal Renamed to Journal (or: nix-journal Is Gone)</a></li>
     <li><a href="2026-12-19-the-sweep-that-tried-to-look-like-usage/">The Sweep That Tried to Look Like Usage: 98 Percent Robots</a></li>
     <li><a href="2026-12-18-homelab-home-arpa-tls-stale-ca-trust/">homelab.home.arpa TLS Broken by Stale Committed CA</a></li>
     <li><a href="2026-12-18-deskflow-clipboard-libportal-override-empirical-test/">Deskflow Clipboard: The libportal 0.11 Override, Reinforced by an Empirical Test</a></li>
     <li><a href="2026-12-18-google-drive-video-helper-firefox-esr-switch/">Google Drive Video Helper: Switching to Firefox ESR for Signing-Free Install</a></li>
-    <li><a href="2026-12-17-rea-setup-and-draft-acpi-override-for-portege-bios-error/">REA Setup on OpenCode and a Draft ACPI Override for a Portege BIOS Error</a></li>
-    <li><a href="2026-12-16-openrgb-on-a-laptop-with-no-rgb-hardware/">OpenRGB on a Laptop With No RGB Hardware - and the Display Colour Tweaks That Applied</a></li>
   </ul>
 </section>
 <section class="cb-series" id="series">
   <h2>Series Archive</h2>
   <div class="cb-series__list">
+    <details class="cb-series__item">
+      <summary class="cb-series__summary">
+        <span class="cb-series__name">Stub-Ld to Store SDK</span>
+        <span class="cb-series__count">2 parts</span>
+      </summary>
+      <ul class="cb-series__parts">
+        <li><a href="2026-12-21-from-stub-ld-to-store-sdk/">From Stub-Ld to Store SDK (or: An Android TV Demo App and the Toolchain Behind It)</a></li>
+        <li><a href="2026-12-21-the-store-sdk-takes-over/">The Store SDK Takes Over (or: From a Hand-Built Workaround to a Declared Toolchain)</a></li>
+      </ul>
+    </details>
     <details class="cb-series__item">
       <summary class="cb-series__summary">
         <span class="cb-series__name">Clipboard on the NixOS workstation</span>
