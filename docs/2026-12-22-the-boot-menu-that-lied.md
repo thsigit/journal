@@ -128,8 +128,49 @@ The 5 leftover systemd-boot entry files (318-322) were then deleted; `/boot/load
 ### 3.6 Docs and commit
 
 - `nix-lab` `system/boot.nix` toggle committed as `d47d91d` ("feat: switch bootloader to grub (systemd-boot commented out, toggle preserved)").
-- `nix-lab` `README.md` updated: new "Bootloader" row in the Live status table (GRUB 2.12 UEFI since 2026-12-22) and the `boot.nix` layout comment. Left uncommitted per repo policy.
+- `nix-lab` `README.md` updated: new "Bootloader" row in the Live status table (GRUB 2.12 UEFI since 2026-12-22) and the `boot.nix` layout comment. Committed as `c86610c`, pushed to `origin/main`.
 - This journal post plus regenerated index.
+
+### 3.7 Post-boot verification (later the same day)
+
+The owner rebooted the machine and selected **"NixOS - (Manual Edit)"** from the GRUB menu - the switch's first real-world exercise. Evidence:
+
+```text
+/proc/cmdline:  BOOT_IMAGE=(hd0,gpt2)/nix/var/nix/profiles/system/kernel
+                init=/nix/var/nix/profiles/system/init quiet loglevel=3 ...
+efibootmgr:     BootCurrent: 0004   (NixOS-boot -> \EFI\NixOS-boot\grubx64.efi)
+profile:        /nix/var/nix/profiles/system -> system-323-link
+```
+
+`gpt2` is the root filesystem, and `BOOT_IMAGE`/`init=` run through the stable profile symlinks - the failsafe entry's indirection, not the ESP-pinned default. Gen 323 booted cleanly.
+
+The owner observed **no functional difference** between the failsafe and the default entry. Verified - this is by design. While GRUB is enabled, `grub.cfg` is regenerated on every switch, so both entries are rewritten together and always resolve to the same generation:
+
+| | Default "NixOS" | "NixOS - (Manual Edit)" |
+|---|---|---|
+| Kernel | ESP copy `($ESP)/kernels/lnixhpxz...-bzImage` | root-FS symlink -> `/nix/store/lnixhpxz.../bzImage` |
+| Initrd | ESP copy `j916r7qh...-initrd` | root-FS symlink -> `/nix/store/j916r7qh.../initrd` |
+| `init=` | pinned gen-323 closure `gnyfsvmv...` | `/nix/var/nix/profiles/system/init` (symlink -> gen 323) |
+
+Same kernel hash, same initrd hash, same closure; the only observable difference is the indirection in `/proc/cmdline` and which filesystem supplies the kernel. The entries diverge only under failure conditions:
+
+1. **ESP damage** - `/boot/kernels/` corrupt or uuid `3E08-3093` unfindable: the default entry dies; the failsafe reads kernel/initrd from `/nix/store` on the root FS and still boots.
+2. **Frozen/stale `grub.cfg`** - the documented workflow of flipping back to systemd-boot: the default entry pins the generation at freeze time; the failsafe tracks the live symlink to the newest generation.
+3. **Broken current generation** - after a recovery rebuild repoints the symlinks, the failsafe boots the fixed generation without needing a `grub.cfg` regen.
+
+Where the entry comes from - config, not GRUB: GRUB2 has no "failsafe" concept; it renders whatever `grub.cfg` contains. The entry is declared in the flake. `system/grub-failsafe.nix` (imported by `system/default.nix`, so present in every profile that cascades `system/`: `system`, `server`, `workstation`, `ai-gateway` - the independent `#failsafe` recovery profile is a separate thing) sets:
+
+```nix
+boot.loader.grub.extraEntries = ''
+  menuentry "NixOS - (Manual Edit)" --class nixos {
+    search --set=drive1 --fs-uuid 7b14c665-b692-43de-a090-322a236e2c3b
+    linux ($drive1)/nix/var/nix/profiles/system/kernel init=...
+    initrd ($drive1)/nix/var/nix/profiles/system/initrd
+  }
+'';
+```
+
+The NixOS GRUB installer module appends that raw text to the generated `grub.cfg` alongside the standard "NixOS" entry and the "All configurations" submenu. Two design points from the module's own comments: `extraEntries` is emitted by the installer itself (no activation script patching `grub.cfg` afterwards), and it references the stable profile symlinks instead of `config.system.build.toplevel` (which would recurse at eval time). The root UUID is hard-coded - if the disk UUID ever changes, the entry needs a manual edit (hence the name). The entry has existed since the August 2026 grub-failsafe experiments but was inert while systemd-boot was active (the `grub.cfg` sat frozen); this switch made it a live menu item.
 
 ## 4. Diagnosis
 
@@ -152,7 +193,7 @@ The 5 leftover systemd-boot entry files (318-322) were then deleted; `/boot/load
 | Bootloader | GRUB 2.12, UEFI, ESP `/boot`, first in NVRAM boot order (Boot0004) |
 | `/boot/loader/entries/` | empty (systemd-boot entries all removed) |
 | `system/boot.nix` | GRUB enabled, systemd-boot block commented out (toggle preserved), committed `d47d91d` |
-| `nix-lab` README | Live status + layout doc updated (uncommitted) |
+| `nix-lab` README | Live status + layout doc updated, committed `c86610c`, pushed |
 | Failsafe | "NixOS - (Manual Edit)" grub.cfg entry tracks the current generation via the stable profile symlink |
 
 ## 6. Verification Status
@@ -163,17 +204,17 @@ The 5 leftover systemd-boot entry files (318-322) were then deleted; `/boot/load
 | grub.cfg paths (kernel, initrd, init closures) all exist | [pass] |
 | NVRAM boot order puts GRUB first; default grub entry = gen 323 | [pass] |
 | Dry-build validated before the live switch | [pass] |
-| Machine actually boots via GRUB | [warn] not yet exercised - NVRAM is set, but no reboot has happened since the switch |
+| Machine actually boots via GRUB | [pass] rebooted 2026-12-22: owner selected "NixOS - (Manual Edit)" from the GRUB menu; `BootCurrent: 0004`; cmdline shows the failsafe indirection (`BOOT_IMAGE=(hd0,gpt2)/nix/var/nix/profiles/system/kernel`); gen 323 booted cleanly (section 3.7) |
 | Rollback depth | [warn] only gen 322; 318-321 removed mid-session by unverified means |
 | Home cleanup kept owner-specified items | [pass] (`mozilla`, `.local/share/opencode`, `.gradle/caches`, `.npm`, all personal dirs) |
 
 ## 7. Pending Actions
 
-1. Reboot once to confirm the GRUB menu appears and the default entry boots gen 323 cleanly (keep the "Manual Edit" failsafe in mind as the escape hatch).
+1. [done 2026-12-22] Reboot exercised: GRUB menu appeared; owner booted the "Manual Edit" failsafe entry; `BootCurrent: 0004`; gen 323 (section 3.7).
 2. Decide the fate of ~11.6G of unused podman images (`vane` 8.76G, `litellm` 1.11G, etc.; only `linkding` runs). `podman image prune -a` after checking what the running services reference.
 3. Optional further reclaim in `~`: `.npm` 1.8G, `.gradle/caches` 1.4G, `/tmp/opencode` 1.3G (verify no active session first).
-4. Restore a sensible rollback depth (2-3 generations) after the next successful boot.
-5. Commit the `nix-lab` README doc update and this journal post when the owner asks.
+4. Restore a sensible rollback depth (2-3 generations) at the next rebuild - the machine has now booted successfully, so this is safe.
+5. [done 2026-12-22] Repos committed and pushed: nix-lab `c86610c` (README; `d47d91d` boot.nix rode along), journal `8cf6bc26` (post + index), plus this update commit.
 
 ## 8. Recommendations
 
