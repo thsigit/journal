@@ -31,25 +31,35 @@ hide:
       <span class="cb-card__date">2026-12-22</span>
     </div>
     <div class="cb-card">
-      <a href="2026-12-21-from-stub-ld-to-store-sdk/">From Stub-Ld to Store SDK (or: An Android TV Demo App and the Toolchain Behind It)</a>
-      <span class="cb-card__date">2026-12-21</span>
+      <a href="2026-12-22-cinnamon-xfce4-desktop-migration-and-xfconf-symlink-recovery/">Cinnamon, XFCE4, and the Symlink That Ate Its Own Panels (or: One Workstation, Three Desktops, and a Live xfconfd)</a>
+      <span class="cb-card__date">2026-12-22</span>
     </div>
   </div>
 </section>
 <section class="cb-latest" id="latest">
   <h2>More Recent Posts</h2>
   <ul>
+    <li><a href="2026-12-22-workstation-desktop-specialisations-xfce4-regressions/">The Specialisations Land, and XFCE Fights Back (or: Boot-Time Desktops, Empty Launchers, and a Web Browser Nobody Could Find)</a></li>
+    <li><a href="2026-12-21-from-stub-ld-to-store-sdk/">From Stub-Ld to Store SDK (or: An Android TV Demo App and the Toolchain Behind It)</a></li>
     <li><a href="2026-12-21-the-store-sdk-takes-over/">The Store SDK Takes Over (or: From a Hand-Built Workaround to a Declared Toolchain)</a></li>
     <li><a href="2026-12-20-the-slimming-of-the-skills/">Four Writers, One Contract (or: The Slimming of the Skills)</a></li>
     <li><a href="2026-12-19-acpi-tpld-bios-error-override-attempt-not-fixed/">ACPI TPLD BIOS Error: Override Attempt, Not Fixed</a></li>
     <li><a href="2026-12-19-every-listed-model-actually-works/">The Model Picker, Pruned Honest (or: Every Listed Model Actually Works)</a></li>
-    <li><a href="2026-12-19-nix-journal-is-gone/">The Nix Journal Renamed to Journal (or: nix-journal Is Gone)</a></li>
-    <li><a href="2026-12-19-the-sweep-that-tried-to-look-like-usage/">The Sweep That Tried to Look Like Usage: 98 Percent Robots</a></li>
   </ul>
 </section>
 <section class="cb-series" id="series">
   <h2>Series Archive</h2>
   <div class="cb-series__list">
+    <details class="cb-series__item">
+      <summary class="cb-series__summary">
+        <span class="cb-series__name">Workstation desktop specialisations</span>
+        <span class="cb-series__count">2 parts</span>
+      </summary>
+      <ul class="cb-series__parts">
+        <li><a href="2026-12-22-cinnamon-xfce4-desktop-migration-and-xfconf-symlink-recovery/">Cinnamon, XFCE4, and the Symlink That Ate Its Own Panels (or: One Workstation, Three Desktops, and a Live xfconfd)</a></li>
+        <li><a href="2026-12-22-workstation-desktop-specialisations-xfce4-regressions/">The Specialisations Land, and XFCE Fights Back (or: Boot-Time Desktops, Empty Launchers, and a Web Browser Nobody Could Find)</a></li>
+      </ul>
+    </details>
     <details class="cb-series__item">
       <summary class="cb-series__summary">
         <span class="cb-series__name">Stub-Ld to Store SDK</span>
