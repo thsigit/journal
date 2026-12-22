@@ -210,11 +210,11 @@ The NixOS GRUB installer module appends that raw text to the generated `grub.cfg
 
 ## 7. Pending Actions
 
-1. [done 2026-12-22] Reboot exercised: GRUB menu appeared; owner booted the "Manual Edit" failsafe entry; `BootCurrent: 0004`; gen 323 (section 3.7).
+1. (done 2026-12-22) Reboot exercised: GRUB menu appeared; owner booted the "Manual Edit" failsafe entry; `BootCurrent: 0004`; gen 323 (section 3.7).
 2. Decide the fate of ~11.6G of unused podman images (`vane` 8.76G, `litellm` 1.11G, etc.; only `linkding` runs). `podman image prune -a` after checking what the running services reference.
 3. Optional further reclaim in `~`: `.npm` 1.8G, `.gradle/caches` 1.4G, `/tmp/opencode` 1.3G (verify no active session first).
 4. Restore a sensible rollback depth (2-3 generations) at the next rebuild - the machine has now booted successfully, so this is safe.
-5. [done 2026-12-22] Repos committed and pushed: nix-lab `c86610c` (README; `d47d91d` boot.nix rode along), journal `8cf6bc26` (post + index), plus this update commit.
+5. (done 2026-12-22) Repos committed and pushed: nix-lab `c86610c` (README; `d47d91d` boot.nix rode along), journal `8cf6bc26` (post + index), plus this update commit.
 
 ## 8. Recommendations
 
