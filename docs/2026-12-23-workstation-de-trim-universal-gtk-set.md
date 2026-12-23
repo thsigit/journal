@@ -119,6 +119,18 @@ Added to `environment.systemPackages`: `xfce4-terminal`, `ristretto`,
 `gnome-calendar`, `onboard`, `remmina`. Kept (NOT excluded): `aurorae`
 (window decorations), `plasma-workspace-wallpapers` (default wallpapers).
 
+**Honest caveat (the `excludePackages` gotcha):** `environment.plasma6.excludePackages`
+only removes packages that report themselves as **optional** dependencies of the
+Plasma 6 module. Two of the entries in the plan's list - `dolphin` and
+`plasma-browser-integration` - are **non-optional** dependencies of the Plasma 6
+module, so excluding them is silently a no-op: they remain in the KDE closure
+regardless. Verified post-switch: the built KDE specialisation closure still
+contains `dolphin-26.08.3` and `plasma-browser-integration-6.8.4`. The other ten
+entries (konsole, gwenview, kate, elisa, ark, okular, spectacle, khelpcenter,
+krdp, ffmpegthumbs) were genuinely removed. This is a real limitation of the plan
+-- the file manager and browser integration survive in KDE, and their store cost
+is not reclaimed by GC.
+
 ### 4.4 Cinnamon (`profiles/workstation/cinnamon.nix`)
 
 Added `environment.cinnamon.excludePackages`:
@@ -179,9 +191,11 @@ Switched to generation 343. Committed as `0075bba` in `/srv/repo/nix-lab`
 - **Base (XFCE) closure:** universal apps present (`xfce4-terminal`, `ristretto`,
   `thunar`, `parole`, `xfce4-screenshooter`, `xreader`, `gnome-calculator`,
   `gnome-calendar`, `onboard`, `remmina`); `mousepad` absent.
-- **KDE specialisation closure:** universal apps present; excluded KDE apps
-  absent from `systemPackages` (only `dolphin-plugins` remains as a transitive
-  KDE dependency, not the excluded `dolphin`); `aurorae`/wallpapers kept.
+- **KDE specialisation closure:** universal apps present; ten of the twelve
+  excluded KDE apps are gone from the built closure (konsole, gwenview, kate,
+  elisa, ark, okular, spectacle, khelpcenter, krdp, ffmpegthumbs).
+  `dolphin` and `plasma-browser-integration` remain as non-optional Plasma 6
+  dependencies (see the caveat in 4.3); `aurorae`/wallpapers kept.
 - **Cinnamon specialisation closure:** universal apps present; excluded Cinnamon
   apps absent; `nemo`, `file-roller`, and the universal GTK apps kept.
 - **Operator testing:** rebooted and tested each DE (XFCE, KDE, Cinnamon) via
@@ -193,23 +207,52 @@ Switched to generation 343. Committed as `0075bba` in `/srv/repo/nix-lab`
 
 The trim frees space by content-addressing: the universal GTK apps are already
 in the Cinnamon closure, so adding them to XFCE/KDE costs nothing extra; the
-heavier per-DE clones (Konsole, Dolphin, Gwenview, Kate, Okular, GNOME
+heavier per-DE clones (Konsole, Gwenview, Kate, Okular, GNOME
 terminal/viewer/editor, etc.) are now unreferenced by anything, so garbage
 collection can actually reclaim them. The plan estimated ~0.5-1.5 GB of
-app-level savings; the DE frameworks/shells remain (the bulk of the store).
+app-level savings; the DE frameworks/shells remain (the bulk of the store), and
+the KDE caveat (dolphin, plasma-browser-integration) keeps part of the planned
+KDE saving unrealized.
 
-Store is at 84% (17 G free on `/dev/sda2`). The position is unchanged because
-GC has not yet been run (see Pending).
+### 6.1 Garbage-collection outcome vs pre-trim
+
+The store position before and after the trim + GC:
+
+| Point | Used | Free | Used % |
+|---|---:|---:|---:|
+| Pre-trim (handoff, gen 342) | 87 G | 17 G | 84% |
+| First GC (`-d`, only gen 342 purged) | 86 G | 17 G | 84% |
+| Second GC (`-d`, after stale roots removed) | 69 G | 34 G | 67% |
+
+The first GC freed only ~92.5 MiB: the trimmed apps were still pinned by stale
+root symlinks (`/home/sigit/result` pointed at the pre-trim KDE specialisation;
+`/srv/repo/nix-lab/result` and many `/tmp/nixos-test*` / `/tmp/toplevel-*`
+links pointed at old 26.05 test closures). Once those 22 stale roots were
+removed, a second `nix-collect-garbage -d` freed **16.0 GiB** (20,274 store
+paths), taking the store from 84% to 67% (34 G free).
+
+Note the 16 G freed is larger than the ~0.5-1.5 G app-level estimate because it
+also reclaimed the old 26.05 test/experiment closures that the stale roots had
+been holding, not just the trimmed apps. The trim itself contributed the
+un-excluded KDE, XFCE, and Cinnamon apps; the bulk came from retiring the stale
+test generations.
+
+After GC the system is healthy: booted == current (gen 343, the only remaining
+generation), zero failed units, and the trimmed apps are confirmed gone from the
+store except the non-optional KDE survivors (dolphin, plasma-browser-integration).
 
 ## 7. Pending Actions
 
-- Run `sudo nix-collect-garbage -d` to actually free the newly-unreferenced
-  closures (operator-approved earlier for GC). Note `-d` also purges
-  non-current generations, removing rollback to gens 342/343.
-- Push the `nix-lab` commits (`0075bba`, `b89be3f`) - currently `main` is ahead
-  2 of `origin/main`. Only push if the operator asks.
+- Accept or address the KDE caveat: `dolphin` and `plasma-browser-integration`
+  remain in the KDE closure because they are non-optional Plasma 6 dependencies.
+  To actually drop them one would need to override the Plasma 6 module's
+  dependency set (out of scope for this plan), or accept them as a permanent
+  part of KDE's closure.
 - Decide whether to note the XFCE `mousepad` exclusion rationale (cudatext) in
   the app menu/descriptions for discoverability.
+- If later store pressure appears, re-check for new stale result/test root
+  symlinks before running `nix-collect-garbage -d`; roots pin old closures and
+  defeat GC.
 
 ## 8. Recommendations
 
@@ -219,11 +262,17 @@ GC has not yet been run (see Pending).
 2. **Keep the `keep` exclusions intact:** `aurorae` + wallpapers (KDE),
    `nemo` + `file-roller` (Cinnamon). They are load-bearing for shell look and
    archive handling.
-3. **Run GC only after confirming no rollback is needed**, since `-d` is
-   destructive to old generations.
+3. **Document the KDE `excludePackages` limitation** in the repo notes:
+   only optional Plasma 6 packages are removable; dolphin and
+   plasma-browser-integration are non-optional and will not be excluded by this
+   option.
 4. **Re-verify after any package bump** that the exclusion lists still resolve;
    option names are stable, but a nixpkgs update could rename a `kdePackages`
-   attribute.
+   attribute or change which Plasma 6 packages are optional.
+5. **Before running `nix-collect-garbage -d`, sweep stale result/test root
+   symlinks** (`~/result`, `/srv/repo/*/result`, `/tmp/nixos-test*`,
+   `/tmp/toplevel-*`). They pin old closures and make GC appear to free almost
+   nothing; removing them first is what releases the reclaimable space.
 
 ---
 
