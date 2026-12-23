@@ -13,6 +13,9 @@ tags:
 nav:
   series: "Desktop environment idle footprint"
   part: 1
+  next:
+    title: "The Trim Pays Off at Idle (or: KDE After the Universal GTK Diet)"
+    slug: 2026-12-23-desktop-environment-idle-footprint-kde-trim
 ---
 
 # How Much RAM Does Your Desktop Actually Eat? (or: Three Desktops, One Workstation, and the Idle Footprint That Divides Them)
