@@ -18,6 +18,9 @@ nav:
   prev:
     title: "Cinnamon, XFCE4, and the Symlink That Ate Its Own Panels (or: One Workstation, Three Desktops, and a Live xfconfd)"
     slug: 2026-12-22-cinnamon-xfce4-desktop-migration-and-xfconf-symlink-recovery
+  next:
+    title: "One App Set, Three Desktops (or: Trimming the Per-DE Duplicates and Standardizing on a Universal GTK Set)"
+    slug: 2026-12-23-workstation-de-trim-universal-gtk-set
 ---
 
 # The Specialisations Land, and XFCE Fights Back (or: Boot-Time Desktops, Empty Launchers, and a Web Browser Nobody Could Find)
