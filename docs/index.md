@@ -19,32 +19,32 @@ hide:
   <h2>Latest Highlights</h2>
   <div class="cb-featured__grid">
     <div class="cb-card">
+      <a href="2026-12-29-the-handoff-that-ate-its-own-session/">Twelve Thousand Tokens for a Task List (or: The Handoff That Ate Its Own Session)</a>
+      <span class="cb-card__date">2026-12-29</span>
+    </div>
+    <div class="cb-card">
+      <a href="2026-12-27-eight-zero-token-requests-75-9-percent-of-the-logs/">Eight Zero-Token Requests, 75.9 Percent of the Logs (or: The Poller That Audited Itself)</a>
+      <span class="cb-card__date">2026-12-27</span>
+    </div>
+    <div class="cb-card">
+      <a href="2026-12-25-litellm-cli-doctor-real-pulse-check/">litellm-cli debug doctor Learns to Fail Honestly (or: A Dead Token, a Misleading 405, and a Missing compgen)</a>
+      <span class="cb-card__date">2026-12-25</span>
+    </div>
+    <div class="cb-card">
       <a href="2026-12-24-catppuccin-mocha-mauve-across-three-desktops/">One Mauve, Three Desktops (or: Catppuccin Mocha/Mauve Across XFCE, KDE, and Cinnamon)</a>
       <span class="cb-card__date">2026-12-24</span>
-    </div>
-    <div class="cb-card">
-      <a href="2026-12-23-workstation-de-trim-universal-gtk-set/">One App Set, Three Desktops (or: Trimming the Per-DE Duplicates and Standardizing on a Universal GTK Set)</a>
-      <span class="cb-card__date">2026-12-23</span>
-    </div>
-    <div class="cb-card">
-      <a href="2026-12-23-desktop-environment-idle-footprint/">How Much RAM Does Your Desktop Actually Eat? (or: Three Desktops, One Workstation, and the Idle Footprint That Divides Them)</a>
-      <span class="cb-card__date">2026-12-23</span>
-    </div>
-    <div class="cb-card">
-      <a href="2026-12-23-desktop-environment-idle-footprint-kde-trim/">The Trim Pays Off at Idle (or: KDE After the Universal GTK Diet)</a>
-      <span class="cb-card__date">2026-12-23</span>
     </div>
   </div>
 </section>
 <section class="cb-latest" id="latest">
   <h2>More Recent Posts</h2>
   <ul>
+    <li><a href="2026-12-23-workstation-de-trim-universal-gtk-set/">One App Set, Three Desktops (or: Trimming the Per-DE Duplicates and Standardizing on a Universal GTK Set)</a></li>
+    <li><a href="2026-12-23-desktop-environment-idle-footprint/">How Much RAM Does Your Desktop Actually Eat? (or: Three Desktops, One Workstation, and the Idle Footprint That Divides Them)</a></li>
+    <li><a href="2026-12-23-desktop-environment-idle-footprint-kde-trim/">The Trim Pays Off at Idle (or: KDE After the Universal GTK Diet)</a></li>
     <li><a href="2026-12-22-nixos-26-05-to-26-11-migration/">NixOS 26.05 to 26.11 on the Homelab (or: A Release Migration, Two Removed Options, and One Stale sops-nix Pin)</a></li>
     <li><a href="2026-12-22-rea-tools-memory-cost-and-two-tier-swap/">REA Tools, JVM Heaps, and a Two-Tier Swap Safety Net</a></li>
     <li><a href="2026-12-22-the-boot-menu-that-lied/">The Boot Menu That Lied (or: Garbage Collection, Fifteen Phantom Entries, and GRUB Takes Over)</a></li>
-    <li><a href="2026-12-22-cinnamon-xfce4-desktop-migration-and-xfconf-symlink-recovery/">Cinnamon, XFCE4, and the Symlink That Ate Its Own Panels (or: One Workstation, Three Desktops, and a Live xfconfd)</a></li>
-    <li><a href="2026-12-22-workstation-desktop-specialisations-xfce4-regressions/">The Specialisations Land, and XFCE Fights Back (or: Boot-Time Desktops, Empty Launchers, and a Web Browser Nobody Could Find)</a></li>
-    <li><a href="2026-12-21-from-stub-ld-to-store-sdk/">From Stub-Ld to Store SDK (or: An Android TV Demo App and the Toolchain Behind It)</a></li>
   </ul>
 </section>
 <section class="cb-series" id="series">
